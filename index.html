@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Marble & Granite International Co.</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@300..800&family=Parkinsans:wght@300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700&family=Lora:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Merriweather:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="pics/mgic-logo-removebg-preview.png" alt="Logo" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="burger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-kicker">Luxury in Every Stone</span>
+
+        <h1>
+          Premium Marble
+          <span class="hero-subline">for Timeless Interiors</span>
+        </h1>
+
+        <p>
+          Discover a curated selection of world-class marble and granite for
+          mosques, villas, hotels, and landmark interiors that last for
+          generations.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#products" class="btn-primary">View Our Collection</a>
+          <a href="#contact" class="btn-secondary">Request a Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section-header">
+        <h2>About Our Company</h2>
+        <p>Precision, quality, and craftsmanship for over three decades</p>
+      </div>
+      <div class="about-container">
+        <div class="about-image">
+          <img src="pics/ho.png" alt="Showroom" />
+        </div>
+        <div class="about-content">
+          <p>
+            Marble & Granite International Co. is one of the Middle East’s
+            premier suppliers of natural stone. Founded in 1985, we combine
+            traditional artistry with modern technology to produce elegant stone
+            surfaces for homes and businesses worldwide.
+          </p>
+          <p>
+            Our mission is to bring nature’s beauty to your spaces, with a
+            commitment to sustainability and timeless design.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section
+      class="section"
+      id="products"
+      style="background: var(--gray-light)"
+    >
+      <div class="section-header">
+        <h2>Our Stone Collection</h2>
+        <p>Explore our premium marble and granite selections</p>
+      </div>
+
+      <div class="material-tabs">
+        <button class="tab-btn active" data-tab="marble">Marble</button>
+        <button class="tab-btn" data-tab="granite">Granite</button>
+      </div>
+
+      <!-- ✅ فقط material-grid واحد، وكل العينات داخله -->
+      <div class="material-grid">
+        <!-- Marble -->
+        <div class="material-sample marble show">
+          <img src="pics/Close-Up-161 (1).jpg" alt="Carrara White" />
+          <div class="sample-info">
+            <h3>Carrara White</h3>
+            <p>Classic white marble with soft gray veining</p>
+          </div>
+        </div>
+
+        <div class="material-sample marble show">
+          <img src="pics/calacatta-1-500x500.jpg" alt="Calacatta" />
+          <div class="sample-info">
+            <h3>Calacatta</h3>
+            <p>Luxurious white marble with dramatic veining</p>
+          </div>
+        </div>
+
+        <div class="material-sample marble show">
+          <img
+            src="pics/Marquina_Black-Negro_Marquina-500x500.jpg"
+            alt="Calacatta"
+          />
+          <div class="sample-info">
+            <h3>Calacatta</h3>
+            <p>Luxurious white marble with dramatic veining</p>
+          </div>
+        </div>
+
+        <div class="material-sample marble show">
+          <img src="pics/carrara-statuarietto-500x500.jpg" alt="Statuarietto" />
+          <div class="sample-info">
+            <h3>Statuarietto</h3>
+            <p>Elegant white marble with fine grey veining</p>
+          </div>
+        </div>
+
+        <div class="material-sample marble show">
+          <img
+            src="pics/marble_Calacatta-Oro_giQcLiaGa4pDrEzQARwY.jpg"
+            alt="Calacatta Gold"
+          />
+          <div class="sample-info">
+            <h3>Calacatta Gold</h3>
+            <p>Luxurious marble with warm golden veins</p>
+          </div>
+        </div>
+
+        <!-- Granite -->
+        <div class="material-sample granite">
+          <img src="pics/mak.png" alt="Absolute Black" />
+          <div class="sample-info">
+            <h3>Absolute Black</h3>
+            <p>Elegant deep black granite</p>
+          </div>
+        </div>
+
+        <div class="material-sample granite">
+          <img src="pics/granite-2.jpg" alt="Ubatuba" />
+          <div class="sample-info">
+            <h3>Ubatuba</h3>
+            <p>Green-black granite with sparkling minerals</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="section-header">
+        <h2>Our Recent Projects</h2>
+        <p>Discover our finest marble & granite installations</p>
+      </div>
+
+      <div class="project-grid">
+        <div class="project-card">
+          <img src="pics/pexels-trksami-20277839.jpg" alt="" />
+          <div class="project-overlay">
+            <h3>Prophet's Mosque Expansion</h3>
+            <p>Calacatta Gold Marble</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="pics/pexels-earth-photart-2149767641-35332397.jpg" alt="" />
+          <div class="project-overlay">
+            <h3>Holy Mosque Expansion</h3>
+            <p>Absolute Black Granite</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="pics/image-1.png" alt="" />
+          <div class="project-overlay">
+            <h3>Diriyah</h3>
+            <p>Custom Marble Flooring</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img
+            src="pics/Featured-image-King-Abdulaziz-International-Airport-Jeddah-Saudi-Arabia-1244x700.jpg"
+            alt=""
+          />
+          <div class="project-overlay">
+            <h3>King Abdulaziz International Airport</h3>
+            <p>Custom Marble Flooring</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img
+            src="pics/2-red-sea-global-reveals-laheq-island-1st-private-residential-island-on-red-sea.jpg"
+            alt=""
+          />
+          <div class="project-overlay">
+            <h3>Red Sea</h3>
+            <p>Custom Marble Flooring</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="pics/kaust.png" alt="" />
+          <div class="project-overlay">
+            <h3>King Abdulla University</h3>
+            <p>Custom Marble Flooring</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="gallery" style="background: var(--gray-light)">
+      <div class="section-header">
+        <h2>Gallery</h2>
+        <p>Showcasing our finest materials and projects</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item show">
+          <img src="pics/Close-Up-161 (1).jpg" />
+        </div>
+        <div class="gallery-item show"><img src="pics/mak.png" /></div>
+        <div class="gallery-item show"><img src="pics/granite-2.jpg" /></div>
+        <div class="gallery-item show"><img src="pics/project-2.jpg" /></div>
+        <div class="gallery-item show"><img src="pics/project-3.jpg" /></div>
+        <div class="gallery-item show">
+          <img src="pics/shutterstock_1148506721.jpg" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <span class="close-lightbox">&times;</span>
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="section-header">
+        <h2>Contact Us</h2>
+        <p>Let’s bring your vision to life</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <img src="pics/icon-location.png" alt="" />
+          <h3>Location</h3>
+          <p>Binladin Residential & Industrial Compound, Bahra, Jeddah 41019</p>
+        </div>
+
+        <div class="contact-item">
+          <img src="pics/icon-phone.png" alt="" />
+          <h3>Phone</h3>
+          <p>+966 12 239 5100</p>
+        </div>
+
+        <div class="contact-item">
+          <img src="pics/icon-email.png" alt="" />
+          <h3>Email</h3>
+          <p>info@mgic.com.sa</p>
+        </div>
+      </div>
+
+      <form
+        class="contact-form"
+        action="https://formspree.io/f/mexample"
+        method="POST"
+      >
+        <label for="name">Full Name</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <!-- Map -->
+      <div class="map-wrapper">
+        <h3>Our Location</h3>
+        <p>Binladin Residential & Industrial Compound, Bahra – Jeddah 41019</p>
+
+        <div class="map-container">
+          <!-- <iframe
+            src="https://www.google.com/maps?q=Binladin+Residential+and+Industrial+Compound,+Bahra,+Jeddah,+Saudi+Arabia&output=embed"
+            allowfullscreen
+            loading="lazy"
+          >
+          </iframe> -->
+
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3714.4357991888496!2d39.51739672402324!3d21.41210897450031!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c17db48c863385%3A0x82604c89102e01fc!2z2LTYsdmD2Kkg2KfZhNix2K7Yp9mFINmI2KfZhNis2LHYp9mG2YrYqiDYp9mE2K_ZiNmE2YrYqQ!5e0!3m2!1sar!2ssa!4v1767601858119!5m2!1sar!2ssa"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <a
+          href="https://www.google.com/maps/place/Binladin+Residential+and+Industrial+Compound,+Bahra,+Jeddah"
+          target="_blank"
+          class="map-btn"
+        >
+          📍 Open in Google Maps
+        </a>
+      </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="scripts.js"></script>
+  </body>
+</html>
